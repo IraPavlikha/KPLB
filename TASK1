@@ -1,0 +1,15 @@
+import java.util.Scanner;
+public class Tasks {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Введіть чотиризначне число: ");
+        int num = sc.nextInt();
+        int third = (num / 10) % 10;
+        if (third % 2 == 0) {
+            int result = (third / 2) * (third / 2);
+            System.out.println("Третя цифра парна. Результат: " + result);
+        } else {
+            System.out.println("Третя цифра непарна");
+        }
+    }
+}
