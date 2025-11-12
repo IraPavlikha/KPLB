@@ -1,0 +1,18 @@
+import java.util.Scanner;
+public class Tasks {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("\nВведіть сторони трикутника a, b, c: ");
+        double sideA = sc.nextDouble();
+        double sideB = sc.nextDouble();
+        double sideC = sc.nextDouble();
+        
+        if (sideA*sideA + sideB*sideB == sideC*sideC ||
+            sideA*sideA + sideC*sideC == sideB*sideB ||
+            sideB*sideB + sideC*sideC == sideA*sideA) {
+            System.out.println("Трикутник прямокутний");
+        } else {
+            System.out.println("Трикутник не прямокутний");
+        }
+    }
+}
