@@ -1,0 +1,18 @@
+import java.util.Scanner;
+public class Tasks {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+      System.out.print("\nПерша людина (рік місяць день): ");
+        int y1 = sc.nextInt(), m1 = sc.nextInt(), d1 = sc.nextInt();
+        System.out.print("Друга людина (рік місяць день): ");
+        int y2 = sc.nextInt(), m2 = sc.nextInt(), d2 = sc.nextInt();
+        
+        if (y1 > y2 || (y1 == y2 && m1 > m2) || (y1 == y2 && m1 == m2 && d1 > d2)) {
+            System.out.println("Перша людина молодша");
+        } else if (y1 == y2 && m1 == m2 && d1 == d2) {
+            System.out.println("Однаковий вік");
+        } else {
+            System.out.println("Друга людина молодша");
+        }
+    }
+}
