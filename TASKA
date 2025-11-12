@@ -1,0 +1,26 @@
+import java.util.Scanner;
+
+public class Tasks {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("\nВведіть номер дії (1 + 2 - 3 * 4 /): ");
+        int op = sc.nextInt();
+        System.out.print("a: ");
+        double a = sc.nextDouble();
+        System.out.print("b: ");
+        double b = sc.nextDouble();
+        
+        double res = 0;
+        String opName = "";
+        switch(op) {
+            case 1: res = a + b; opName = "додавання"; break;
+            case 2: res = a - b; opName = "віднімання"; break;
+            case 3: res = a * b; opName = "множення"; break;
+            case 4: res = a / b; opName = "ділення"; break;
+            default: System.out.println("Невірний номер!"); break;
+        }
+        if (op >= 1 && op <= 4) {
+            System.out.println("Результат " + opName + ": " + res);
+        }
+    }
+}
